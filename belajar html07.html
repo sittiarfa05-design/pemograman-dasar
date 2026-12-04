@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>cara membuat link untuk menggabungkan halaman web</title>
+</head>
+<body>
+    <h1>cara membuat link di html</h1>
+    <a href="#penutup">Meluncur ke Penutup</a>
+    <p>link pada html di buat dengan tag a,kemudian tag ini harus memilik atribut herf untuk menentukan alamat url tujuan dari link</p>
+    <a herf="http;//petanikode.com/">petani kode</a>
+    <h2>jenis-jenis link pada html</h2>
+    <pre>
+        1.internal link,link yang menuju ke domain atau halaman web itu sendiri;
+        2.external link,link yang menuju domain lain-lain
+        jadi,internal link biasanya di gunkan untuk mnghubungkan halamn yang satu dengan yang lainnya dalam satu website atau domian,
+        sementara eksternal link di gunakan untuk membuka web atau domain lain.
+    </pre>
+    <br /> contohnya intrnal link ada pada link di bawah ini
+    <br /><a href="index.html">Home</a>
+    <p>contoh eksternal link ada di bagian link
+        <a href="contact.html">contact</a>
+        <br /> pada bagian contact yang bisa terhubung langsung pada contact hanya degan mengklik no contact yang tersedia di web
+    </p>
+    <p>selain href terdapat beberapa atribut yang sering di tambahkan pada link,seperti
+        target,titte,rel,style,dan lain-lain.
+    </p>
+    <h3>contoh link menggunakan atribut target</h3>
+    silahkan kunjungi instagram saya
+      <a href="https://www.instagram.com/stt_arfah/" target="_blank" >instagram saya</a>
+    <h4>menampilkan link dalam sebuah frame</h4>
+    <a href="https://www.petanikode.com" target="myframe">Sebuah Link</a>
+    <p>
+        <!-- frame yang akan menjadi target link -->
+         <iframe name="myframe" width="600" height="400"></iframe>
+    </p>
+    <p><b>menggunakan atribut tittle</b>yang berfungsi membuat tooltips.<b>tooltips</b> adalah informasi tambahan yang akan tampil saat link di sentuh atau kita menahan tap.contoh:
+         <a href="about.html" title="Menuju ke halaman about">About us</a>
+    </p>
+     <p>
+       <b> Membuat Link untuk Memanggil Fungsi Javascript</b>
+        Link dapat juga digunakan untuk memanggil fungsi Javascript.Bandingkan Gadget
+        Pemanggilan fungsi Javascript biasanya dilakukan dengan atribut even seperti onclick, onmouseover, onmouseout, dan sebagainya.
+        Contoh:
+            <a href="#" onclick="alert('Hello World!')">Jalankan JS</a>
+            <br>
+            <a href="#!" onmouseover="alert('link sudah kamu sentuh!')">Coba Sentuh Link ini</a>
+        </p>
+        <br />Sebenarnya hampir semua elemen bisa menjalankan fungsi Javascript dengan atribut event.
+        Nah, khusus untuk link. Dia bisa juga menjalankan fungsi Javascript melalui atribut href atau URL.Bandingkan Gadget
+        Contoh:
+         <a href="javascript:alert('Hello World!')">Jalankan JS</a>
+        
+        <p>
+            <b>Membuat Link untuk Download File</b>
+            Link kadang juga digunakan sebagai link untuk download file.Bandingkan Gadget
+            Cara membuatnya sangat mudah, kita hanya perlu memasukkan alamat URL dari file yang akan di-download.
+            Contoh:
+            <a href="OIP.jpg" download>
+            Download Gambar
+            </a>
+        </p>
+        <p>
+            Membuat Link untuk Mengirim Email
+            Link kadang juga digunakan untuk mengirim email.Bandingkan Gadget
+            Cara membuatnya:
+            Ubah URL tujuan dari link dengan mailto, lalu diikuti dengan alamat email yang akan menerima email.
+            Contoh:
+                        Info lebih lanjut:
+           <a href="mailto:tes@contoh.com" 
+           title="kirim email ke Admin">Hubungi Saya</a>
+        </p>
+        <p>
+            <b>Membuat Link Anchor</b>
+            Link anchor adalah link yang menuju ke suatu elemen tertentu. Cara kerjanya seperti saat kita mengaitkan jangkar, lalu ditarik ke sana. Karena itu, dia dinamakan anchor.
+            Cara membuat link anchor adalah dengan mengisi alamat URL dengan tanda pagar (#), lalu diisi dengan nama id dari elemen yang akan dituju.Bandingkan Gadget
+            Contoh:
+             <h2 id="penutup">Akhir Kata..</h2>
+        </p>
+         <a href="#top">Kembali ke Atas!</a>
+</body>
+</html>

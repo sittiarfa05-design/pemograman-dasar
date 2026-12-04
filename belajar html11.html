@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cara membuat from di html</title>
+</head>
+<body>
+    <p>
+        <h4>cara membuat from di html</h4>
+        Cara Membuat Form di HTML
+        Form di HTML dapat kita buat dengan tag <.form>.
+        Tag ini memiliki beberapa atribut yang harus diberikan, seperti:
+        action untuk menentukan aksi yang akan dilakukan saat data dikirim;
+        method metode pengiriman data.
+        Contoh:
+        <form action="proses.php" method="GET">
+        <!-- form field di sini -->
+        </form>
+        Untuk atribut action, kita dapat mengisinya dengan alaman URL dari endpoint yang akan memproses form.
+        Secara sederhana,—pada contoh di atas— kita akan menyuruh file proses.php untuk memproses data form.
+        kode html d atas belum menghasilkan apa-apa karena belum ada fielednya.
+        Apa itu Field?
+        Field adalah ruas yang dapat diisi dengan data.
+        Contoh field:
+        <input type="text" name="info" />
+        Field memiliki beberapa atribut yang harus diberikan:
+        type merupakan type dari field.
+        name merupakan nama dari field yang akan menjadi kunci dan variabel di dalam program.
+        <h5>Latihan: Membuat Form Login</h5>
+        Pada form login, terdapat beberapa field dan elemen:
+        Field untuk input username atau  email;
+        Field untuk input password;
+        Checkbox untuk remember me;
+        Tombol untuk login.
+    </p>
+    <form action="login.php" method="POST">
+        <fieldset>
+        <legend>Login</legend>
+        <p>
+            <label>Username:</label>
+            <input type="text" name="username" placeholder="username..." />
+        </p>
+        <p>
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="password..." />
+        </p>
+        <p>
+            <label><input type="checkbox" name="remember" value="remember" /> Remember me</label>
+        </p>
+        <p>
+            <input type="submit" name="submit" value="Login" />
+        </p>
+        </fieldset>
+    </form>
+
+</body>
+</html>

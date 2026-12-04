@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cara membuat tabel di  html</title>
+</head>
+<body>
+    <p>
+        <h4>tag untuk membuat tabel di html</h4>
+            Tag <.table> untuk membungkus tabelnya
+            Tag <.thead> untuk membungkus bagian kepala tabel
+            Tag <.tbody> untuk membungkus bagian body dari tabel
+            Tag <.tr> (tabel row) untuk membuat baris
+            Tag <.td> (table  data) untuk membuat sel
+            Tag <.th> (table head) untuk membuat judul pada header
+            Tag yang paling penting untuk diingat adalah tag <.table>,<.tr>,dan<.td>. 
+        Agar Tabelnya memiliki garis, silakan tambahkan atribut border="1" di dalam tag <.table>.
+        dan ada beberpa atribut lainya lagi contohnya:
+        atribut cellpadding adalah ukuran jarak antara teks sel dengan garis.
+        <h5>menggabungkan sel tabel</h5>
+        rowspan untuk menggabungkan baris;
+        colspan untuk menggabungkan kolom.
+        Atribut ini bisa kita berikan kepada tag <.td>atau<.th>.
+kita juga bisa menyisipkan elemen lainya ke dalam sel <.td> dan <.th> seperti gambar,link,video,list,dsb.
+    </p>
+    <hr />
+    <br />
+   <br /> <table border="1">
+        <tr>
+            <th rowspan="2" bgcolor="yellow">bulan</th>
+            <th colspan="3" bgcolor="yellow">hasil panen</th>
+        </tr>
+        <tr>
+            <td rowspan="4">
+                <img src=OIP.jpg width="50" />
+            </td>
+            <th>Baris 2 kolom 2</th>
+            <th>baris 2 kolom 3</th>
+        </tr>
+        <tr>
+            <td bgcolor="red">Baris 3 kolom 1</td>
+            <td>baris 3 kolom 2</td>
+            <td>baris 3 kolom 3</td>
+        </tr>
+        <tr>
+            <td rowspan="2" bgcolor="pink">baris 4 kolom 1</td>
+            <td colspan="2" bgcolor="green">baris 4 kolom 2</td
+        </tr>
+        <tr>
+            <td>tambah</td>
+            <td>tambah</td>
+        </tr>
+    </table>
+</body>
+</html>
